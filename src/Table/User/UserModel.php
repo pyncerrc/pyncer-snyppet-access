@@ -173,7 +173,7 @@ class UserModel extends AbstractModel
             'username' => null,
             'password' => null,
             'internal' => false,
-            'enabled' => true,
+            'enabled' => false,
             'deleted' => false,
         ];
     }
