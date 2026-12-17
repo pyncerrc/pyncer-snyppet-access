@@ -34,7 +34,7 @@ class PatchPasswordItemModule extends PatchUserItemModule
         return $keys;
     }
 
-    protected function getRequirePassword(): bool
+    public function getRequirePassword(): bool
     {
         return true;
     }
